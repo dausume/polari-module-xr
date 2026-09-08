@@ -4,18 +4,18 @@ preservation + the resolve API). Stdlib-only, fake manager — no DB or
 server needed.
 
 Run from the framework root:
-    python3 -m xr.selftest_xr
+    python3 -m xr.xr_selftest
 """
 
 import json
 import types
 
-from xr.xr_settings import (
+from xr.xr_settings_basis import (
     XrGlobalSettings, XrTypeDefault, XrInterfaceVariant,
     SEED_XR_GLOBAL_SETTINGS, SEED_XR_TYPE_DEFAULTS,
     XR_GLOBAL_SETTINGS_NAME, variant_name, xr_global_settings_row,
 )
-from xr.xr_resolution import (
+from xr.custom.xr_resolution import (
     BUILTIN_FRAMING, BUILTIN_MODE, effective_category, resolve_for_space,
     resolve_ladder,
 )

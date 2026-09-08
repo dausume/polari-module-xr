@@ -1,5 +1,5 @@
 """
-@module xr.xr_resolution
+@module xr.custom.xr_resolution
 
 The XR cascade resolver (xr-1): pure functions, no I/O beyond reading
 manager.objectTables. Resolution walks individual → multiscale → type
@@ -14,10 +14,10 @@ Builtin fallbacks when the whole ladder is unset:
 
 @consumers
   - xr.xr_api (/api/xr/resolve)
-  - xr.selftest_xr
+  - xr.xr_selftest
 """
 
-from xr.xr_settings import xr_global_settings_row
+from xr.xr_settings_basis import xr_global_settings_row
 
 BUILTIN_MODE = 'none'
 BUILTIN_FRAMING = 'exhibit'

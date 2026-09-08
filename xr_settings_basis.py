@@ -1,5 +1,5 @@
 """
-@module xr.xr_settings
+@module xr.xr_settings_basis
 
 XR settings rows (xr-1, WEBXR_PLAN.md §xr-1): the anchor objects of the
 four-level mode/framing cascade plus the per-mode interface variants.
@@ -15,13 +15,13 @@ The multiscale and individual cascade levels live as `xr_mode` /
 `xr_framing` fields on MultiScaleSimulationDefinition and
 SimSpaceDefinition respectively. Resolution logic (first explicitly-set
 walking individual→multiscale→type→global, with provenance) lives in
-xr.xr_resolution — these files stay pure data.
+xr.custom.xr_resolution — these files stay pure data.
 
 @consumers
   - polariServer (defClassList + seed_pairs wiring)
-  - xr.xr_resolution (reads the rows)
+  - xr.custom.xr_resolution (reads the rows)
   - xr.xr_api (the /api/xr/resolve surface)
-  - xr.selftest_xr
+  - xr.xr_selftest
 """
 
 from objectTreeDecorators import treeObject, treeObjectInit
